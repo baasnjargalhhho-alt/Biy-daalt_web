@@ -1,0 +1,36 @@
+/* Tablet: 1024px-ээс бага. @container нь Responsive Preview-д ч ажиллана */
+@container (max-width:1024px){
+  .product-grid,.grid-4,.steps{grid-template-columns:repeat(2,1fr)}   /* 2 багана */
+  .nav{gap:16px}
+  .brand small{display:none}
+}
+
+/* Mobile: 768px-ээс бага */
+@container (max-width:768px){
+  #burger{display:grid}                              /* Hamburger гарна */
+  .nav{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;
+       background:#0B1F33;padding:16px 24px;gap:14px}
+  .nav.open{display:flex}                            /* JS нь open class нэмнэ */
+  .hero{padding-top:110px}
+  .hero-grid,.split,.footer-grid,.grid-3,.grid-4,.steps,.product-grid,.stats{grid-template-columns:1fr} /* 1 багана */
+  .stats{gap:16px}
+  .profile-card{flex-direction:column;text-align:center}
+  .btn{width:100%;text-align:center}                 /* дарахад хялбар товч */
+  .btn-row{flex-direction:column}
+  .history{font-size:.85rem}
+}
+
+/* Жинхэнэ жижиг утсан дээр Preview товчийг нуух */
+@media (max-width:600px){ .preview{display:none} }
+
+@media (max-width:768px){
+  .header{top:8px;border-radius:22px}
+  .header-in{height:64px;padding:0 14px}
+  .nav{top:72px;border-radius:20px;background:var(--hd-solid)}
+  .nav a{color:var(--hd-text)}
+  .hero{padding-top:110px}
+  .stats{grid-template-columns:1fr;border-radius:28px}
+  .stats>div+div{border-left:0;border-top:1px solid rgba(255,255,255,.3);padding-top:12px}
+  .panel{padding:24px 18px;margin-top:-40px}
+  .panel-head{flex-direction:column;align-items:flex-start}
+}

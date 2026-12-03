@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Бүтээгдэхүүн | Билэгт Ус</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/animations.css">
+</head>
+<body data-page="products">
+<div id="loader"><span class="drop"></span></div>
+<div id="site-header"></div>
+<div id="site-frame">
+<main>
+
+<section class="page-head"><div class="container">
+  <h1>Бүтээгдэхүүн</h1>
+  <p>Картан дээр хулганаа аваачиж эсвэл товшиж эргүүлээрэй.</p>
+</div></section>
+<section class="section container">
+  <div class="filters" id="filters"></div>
+  <div class="product-grid" id="product-grid"></div>
+</section>
+
+</main>
+<div id="site-footer"></div>
+</div>
+<div class="modal" id="modal" hidden>
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="Хаах">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+<button id="toTop" aria-label="Дээш гарах">↑</button>
+<script src="js/theme.js"></script>
+<script src="js/main.js"></script>
+<script src="js/products.js"></script>
+</body>
+</html>

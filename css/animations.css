@@ -1,0 +1,89 @@
+/* Scroll reveal: js-ready class-ыг main.js нэмсний дараа л ажиллана */
+.js-ready .reveal{opacity:0;transform:translateY(30px);transition:opacity .4s,transform .4s}
+.js-ready .reveal.visible{opacity:1;transform:none}
+
+/* Цэсний underline animation */
+.nav a{transition:transform .20s}
+.nav a:hover{transform:translateY(-2px)}
+.nav a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:#7fd6ec;transition:width .3s}
+.nav a:hover::after,.nav a.active::after{width:100%}
+
+/* Товч, card hover */
+.btn{transition:transform .20s,box-shadow .20s,background .20s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(22,138,173,.4)}
+.product-card{transition:transform .3s}
+.product-card:hover{transform:translateY(-6px)}
+.product-card:hover .card-front,.product-card:hover .card-back{box-shadow:0 16px 36px rgba(11,31,51,.28)}
+.btn-detail{transition:transform .2s}
+.btn-detail:hover{transform:scale(1.05)}
+
+/* Зураг томрох */
+.split img,.hero-img img{transition:transform .3s}
+.split img:hover,.hero-img img:hover{transform:scale(1.03)}
+
+
+/* Back to top: JS нь show class нэмнэ */
+#toTop{opacity:0;pointer-events:none;transition:opacity .3s,transform .3s}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* Хөдөлгөөнийг багасгахыг сонгосон хэрэглэгчид */
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* Усны дусал болон хуучин шилжилтийн эффектүүдийг арилгах */
+.drop,
+.droplet,
+.water-drop,
+.water-effect,
+.transition-drop {
+    display: none !important;
+    animation: none !important;
+}
+
+
+/* Бүтээгдэхүүний карт эргэх */
+.product-card {
+    perspective: 1000px;
+}
+
+.card-inner {
+    transition: transform 0.4s ease;
+    transform-style: preserve-3d;
+}
+
+.product-card.flipped .card-inner {
+    transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+}
+
+.card-back {
+    transform: rotateY(180deg);
+}
+
+#loader{display:none!important}
+html{background:var(--bg,#0a3a66)}
+
+/* Ачаалах animation: JS нь window load дээр hide class нэмнэ */
+#loader{display:none}
+.js-ready #loader{display:grid;position:fixed;inset:0;background:var(--bg);place-items:center;
+                  z-index:200;transition:opacity .3s}
+.js-ready #loader.hide{opacity:0;pointer-events:none}
+.drop{width:36px;height:36px;background:#168AAD;border-radius:50% 0 50% 50%;transform:rotate(-45deg);
+      animation:bounce 1s infinite alternate}
+@keyframes bounce{from{transform:rotate(-45deg) translateY(0)}to{transform:rotate(-45deg) translateY(-14px)}}
+
+
+/* Хуудасны зөөлөн шилжилт */
+body {
+    animation: pageFade 0.3s ease;
+}
+
+@keyframes pageFade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}

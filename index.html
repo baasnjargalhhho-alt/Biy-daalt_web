@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Нүүр | Билэгт Ус</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body data-page="home">
+<div id="loader"><span class="drop"></span></div>
+<div id="site-header"></div>
+<div id="site-frame">
+<main>
+
+<!-- 1. HERO -->
+<section class="hero" id="hero">
+  <div class="container hero-grid">
+    <div class="hero-text reveal">
+      <span class="badge">🇰🇷 Солонгос технологи • Монгол зах зээл</span>
+      <h1>Цэвэр ус —<br><span class="grad">эрүүл амьдрал</span></h1>
+      <p>Бүх төрлийн ус цэвэршүүлэгч, шүүлтүүр болон автомат бидэ суултуурыг БНСУ-аас шууд нийлүүлнэ. Хүргэлт, суурилуулалт үнэгүй.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="products.html">🛒 Бүтээгдэхүүн үзэх →</a>
+        <a class="btn btn-outline" href="#contact">📞 Холбоо барих</a>
+      </div>
+    </div>
+<img class="hero-img" src="images/hero-product.jpg" alt="WaterCare ус цэвэршүүлэгч">
+<a class="down" href="#about">⌄</a>
+</div>
+  <div class="stats reveal">
+    <div><i>💎</i><p><b>14+</b><span>Жилийн туршлага</span></p></div>
+    <div><i>🏢</i><p><b>500+</b><span>Байгууллага харилцагч</span></p></div>
+    <div><i>🛡️</i><p><b>4</b><span>Бүтээгдэхүүний ангилал</span></p></div>
+  </div>
+</section>
+
+<!-- 2. МАНАЙ БҮТЭЭГДЭХҮҮН -->
+<section class="panel" id="products">
+  <div class="panel-head">
+    <div>
+      <span class="tag">БҮТЭЭГДЭХҮҮН</span>
+      <h2>Манай бүтээгдэхүүнүүд</h2>
+      <p>БНСУ-д үйлдвэрлэсэн Winix, WaterCare, AppleBidet брэндийн шилдэг бүтээгдэхүүн</p>
+    </div>
+    <div class="filters" id="filters"></div>
+  </div>
+  <div class="product-grid" id="product-grid" data-limit="6"></div>
+  <p class="center"><a class="btn btn-primary" href="products.html">Бүх бүтээгдэхүүн</a></p>
+</section>
+
+<!-- 3. ЯАГААД БИДНИЙГ СОНГОХ ВЭ -->
+<section class="section alt" id="why">
+  <div class="container">
+    <h2 class="section-title">Яагаад биднийг сонгох вэ?</h2>
+    <div class="grid-4">
+      <article class="info-card reveal"><h3>Солонгос чанар</h3><p>БНСУ-д үйлдвэрлэсэн брэндийг шууд импортолдог.</p></article>
+      <article class="info-card reveal"><h3>Үнэгүй суурилуулалт</h3><p>Хүргэлт, суурилуулалтыг бид үнэгүй хийнэ.</p></article>
+      <article class="info-card reveal"><h3>Шүүлтүүр солих үйлчилгээ</h3><p>Товлосон хугацаанд шүүлтүүрийг сольж өгнө.</p></article>
+      <article class="info-card reveal"><h3>14 жилийн туршлага</h3><p>500+ байгууллага бидэнд итгэжээ.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- 4. УС ЦЭВЭРШҮҮЛЭХ ТЕХНОЛОГИ -->
+<section class="section container" id="tech">
+  <h2 class="section-title">Ус цэвэршүүлэх технологи</h2>
+  <ol class="steps">
+    <li class="reveal"><h3>Эхний шүүлт</h3><p>Элс, шороо, том хог хэсгийг ялгана.</p></li>
+    <li class="reveal"><h3>Идэвхжүүлсэн нүүрс</h3><p>Хлор, үнэр, амтыг зайлуулна.</p></li>
+    <li class="reveal"><h3>Мембран шүүлт</h3><p>Нянг, хүнд металл болон бохирдлыг шүүнэ.</p></li>
+    <li class="reveal"><h3>Эцсийн цэвэрлэгээ</h3><p>Ууж болохуйц цэвэр усыг гаргана.</p></li>
+  </ol>
+</section>
+
+<!-- 5. МАНАЙ ДАВУУ ТАЛ -->
+<section class="section alt" id="advantages">
+  <div class="container split">
+    <img class="reveal" src="images/working.jpeg" alt="Үйлчилгээ">
+    <div class="reveal">
+      <h2 class="section-title left">Манай давуу тал</h2>
+      <ul class="check-list">
+        <li>Бүх төрлийн ус цэвэршүүлэгч, шүүлтүүр нэг дороос</li>
+        <li>Усны нөөцийн сав, цоргыг бүрэн цэвэрлэж, ариутгана</li>
+        <li>Түргэн шуурхай, найдвартай засвар үйлчилгээ</li>
+        <li>Автомат бидэ суултууртай, олон сонголт</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 6. ХАРИЛЦАГЧ БАЙГУУЛЛАГУУД -->
+<section class="section container" id="partners">
+  <h2 class="section-title">Харилцагч байгууллагууд</h2>
+  <div class="partner-row">
+    <span>ТЗҮУГ</span><span>НЗДТГ</span><span>И-март</span><span>Голомт банк</span><span>Их дээд сургуулиуд</span><span>Эмнэлгүүд</span>
+  </div>
+</section>
+
+<!-- НИЙТЛЭЛ -->
+<section class="section alt" id="articles">
+  <div class="container">
+    <h2 class="section-title">Сүүлд нэмэгдсэн нийтлэлүүд</h2>
+    <div class="grid-3">
+      <article class="info-card reveal"><time>2021.01.24</time><h3>Угаалгын машины механик гэмтлээс сэргийлнэ</h3></article>
+      <article class="info-card reveal"><time>2021.01.24</time><h3>WINIX Ts-100, Ts-100s загвар</h3></article>
+      <article class="info-card reveal"><time>2018.01.29</time><h3>Зэвтэй ус хорт хавдар, харшил үүсгэдэг</h3></article>
+    </div>
+  </div>
+</section>
+
+<!-- 7. ХОЛБОО БАРИХ -->
+<section class="section container" id="contact">
+  <h2 class="section-title">Бидэнтэй холбогдоорой</h2>
+  <div class="split">
+    <div>
+      <p><b>Утас:</b> <a href="tel:99186600">99186600</a> · <a href="tel:94956618">94956618</a></p>
+      <p><b>Хаяг:</b> ХУД, 120 мянгат, Цэнгэлдэх хотхон, 207-р байр, 14 тоот</p>
+      <p><b>И-мэйл:</b> info@bileg.us</p>
+    </div>
+    <p class="note">Мессеж илгээх хэсгийг <a href="order.html">Захиалга өгөх</a> хуудсаас ашиглана уу.</p>
+  </div>
+</section>
+
+</main>
+<div id="site-footer"></div>
+</div>
+<button id="toTop" aria-label="Дээш гарах">↑</button>
+<script src="js/theme.js"></script>
+<script src="js/main.js"></script>
+<script src="js/products.js"></script>
+</body>
+</html>
