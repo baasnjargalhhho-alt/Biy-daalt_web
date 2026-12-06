@@ -31,6 +31,20 @@
   <article class="info-card reveal"><h3>Үйлчилгээ</h3><p>Хүргэлт, суурилуулалт, шүүлтүүр солилт.</p></article>
 </div></section>
 
+<section class="section container narrow" id="feedback">
+  <h2 class="section-title">Санал хүсэлт</h2>
+  <p class="section-sub">Таны санал бидэнд чухал. Талбар бүрийг шалгаж байж илгээнэ.</p>
+  <form id="feedbackForm" novalidate>
+    <label>Нэр<input type="text" name="name" placeholder="Бат Болд"><small class="err"></small></label>
+    <label>И-мэйл<input type="text" name="email" placeholder="name@mail.mn"><small class="err"></small></label>
+    <label>Нууц үг<input type="password" name="password" placeholder="8+ тэмдэгт, үсэг ба тоо"><small class="err"></small></label>
+    <label>Санал хүсэлт<textarea name="message" rows="4" placeholder="10–500 тэмдэгт"></textarea><small class="err"></small></label>
+    <small id="msgCount" class="note">0 / 500</small>
+    <button class="btn btn-primary" type="submit">Илгээх</button>
+  </form>
+  <div id="fbResult" class="result" hidden></div>
+</section>
+
 </main>
 <div id="site-footer"></div>
 </div>
@@ -38,5 +52,8 @@
 <script src="js/theme.js"></script>
 <script src="js/main.js"></script>
 <script src="js/products.js"></script>
+<script src="js/algorithms.js"></script>
+<script src="js/validators.js"></script>
+<script src="js/lab9.js"></script>
 </body>
 </html>

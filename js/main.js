@@ -15,7 +15,7 @@ function buildHeader() {
   return `<header class="header" id="header"><div class="container header-in">
     <a class="brand" href="index.html"><img src="images/Logo.jpeg" alt="Лого"><span><b>Билэгт Ус</b><small>Цэвэр усаа хайрлая!</small></span></a>
     <nav class="nav" id="nav">${links}</nav>
-    <div class="tools"
+    <div class="tools">
       <div class="preview" title="Responsive Preview">
         <button data-view="desktop" title="Desktop">🖥</button><button data-view="tablet" title="Tablet">▭</button><button data-view="mobile" title="Mobile">📱</button>
       </div>

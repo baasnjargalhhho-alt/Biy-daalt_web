@@ -17,24 +17,36 @@
 <main>
 
 <section class="page-head"><div class="container"><h1>My Profile</h1></div></section>
-<section class="section container narrow">
+<section class="section container" id="orderList">
   <div class="profile-card">
-    <img class="avatar" src="images/avatar.png" alt="Profile зураг">
+    <div class="avatar avatar-ph">👤</div>
     <div>
       <h2 id="pName">Бат Болд</h2>
       <p id="pEmail">bat@example.mn</p>
       <p id="pPhone">99001122</p>
-      <button class="btn btn-outline" id="editProfile">Профайл засах</button>
+      <div class="btn-row">
+        <button class="btn btn-outline" id="editProfile">Профайл засах</button>
+        <button class="btn btn-outline" id="notifBtn">🔔 Браузерийн сануулга асаах</button>
+      </div>
     </div>
   </div>
-  <h3>Захиалгын түүх (demo)</h3>
-  <table class="history">
-    <thead><tr><th>Огноо</th><th>Бүтээгдэхүүн</th><th>Тоо</th><th>Төлөв</th></tr></thead>
-    <tbody>
-      <tr><td>2026.11.02</td><td>WaterCare DWP-817S</td><td>1</td><td>Хүргэгдсэн</td></tr>
-      <tr><td>2026.11.20</td><td>Шүүлтүүрийн иж бүрдэл</td><td>2</td><td>Боловсруулж байна</td></tr>
-    </tbody>
-  </table>
+
+  <h3 class="sec-h">🔔 Шүүлтүүр солих хуваарь</h3>
+  <div id="schedule"></div>
+
+  <h3 class="sec-h">🧾 Миний авсан бүтээгдэхүүн</h3>
+  <div class="table-wrap">
+    <table class="history">
+      <thead><tr><th>Огноо</th><th>Бүтээгдэхүүн</th><th>Тоо</th><th>Дүн</th><th>Дараагийн солилт</th></tr></thead>
+      <tbody id="orderBody"></tbody>
+    </table>
+  </div>
+
+  <div class="btn-row" style="margin-top:20px">
+    <a class="btn btn-primary" href="products.html">Бүтээгдэхүүн захиалах</a>
+    <button class="btn btn-outline" id="demoBtn">Жишээ өгөгдөл нэмэх</button>
+    <button class="btn btn-outline" id="clearBtn">Түүх арилгах</button>
+  </div>
 </section>
 
 </main>
