@@ -1,0 +1,339 @@
+
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Админ самбар | Билэгт Ус</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f5f7;
+      color: #101820;
+    }
+
+    header {
+      background: #101820;
+      color: white;
+      padding: 20px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    header h2 {
+      color: #b8d0de;
+    }
+
+    header a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 30px auto;
+    }
+
+    .welcome {
+      margin-bottom: 25px;
+    }
+
+    .welcome p {
+      color: #647887;
+      margin-top: 8px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 18px;
+      margin-bottom: 30px;
+    }
+
+    .stat-card, .section {
+      background: white;
+      padding: 22px;
+      border-radius: 14px;
+      box-shadow: 0 4px 15px #1018200d;
+    }
+
+    .stat-card h3 {
+      color: #647887;
+      font-size: 15px;
+      margin-bottom: 12px;
+    }
+
+    .stat-card strong {
+      font-size: 28px;
+      color: #354b60;
+    }
+
+    .section {
+      margin-bottom: 25px;
+    }
+
+    .section h2 {
+      margin-bottom: 18px;
+      color: #354b60;
+    }
+
+    .product-form {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #b8d0de;
+      border-radius: 8px;
+      font: inherit;
+    }
+
+    button {
+      padding: 11px 17px;
+      border: none;
+      border-radius: 8px;
+      background: #354b60;
+      color: white;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    button:hover {
+      background: #7394ac;
+    }
+
+    .danger {
+      background: #b83f55;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 550px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 13px;
+      border-bottom: 1px solid #e3ebef;
+    }
+
+    th {
+      background: #f0f5f7;
+      color: #354b60;
+    }
+
+    .calendar {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 8px;
+    }
+
+    .calendar-day {
+      min-height: 75px;
+      padding: 10px;
+      border-radius: 8px;
+      background: #f0f5f7;
+      font-size: 13px;
+    }
+
+    .changed {
+      background: #d9f2df;
+    }
+
+    .due {
+      background: #f8dada;
+    }
+
+    .soon {
+      background: #fff0c2;
+    }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin: 15px 0;
+      font-size: 13px;
+    }
+
+    .legend span {
+      padding: 7px 10px;
+      border-radius: 6px;
+    }
+
+    footer {
+      background: #101820;
+      color: #b8d0de;
+      padding: 22px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        align-items: flex-start;
+      }
+
+      header nav a {
+        display: inline-block;
+        margin: 8px 10px 0 0;
+      }
+
+      .calendar {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h2>Билэгт Ус | ADMIN</h2>
+
+    <nav>
+      <a href="index.html">Нүүр</a>
+      <a href="products.html">Бүтээгдэхүүн</a>
+      <a href="customer-dashboard.html">Хэрэглэгчийн самбар</a>
+      <a href="index.html">Гарах</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <div class="welcome">
+      <h1>Админ удирдлагын самбар</h1>
+      <p>Бүтээгдэхүүн, захиалга болон шүүлтүүр солих үйлчилгээг удирдах хэсэг.</p>
+    </div>
+
+    <!-- Үндсэн мэдээлэл -->
+    <section class="stats">
+      <div class="stat-card">
+        <h3>Нийт бүтээгдэхүүн</h3>
+        <strong id="product-count">0</strong>
+      </div>
+
+      <div class="stat-card">
+        <h3>Нийт захиалга</h3>
+        <strong id="order-count">0</strong>
+      </div>
+
+      <div class="stat-card">
+        <h3>Шүүлтүүрийн бүртгэл</h3>
+        <strong id="replacement-count">0</strong>
+      </div>
+
+      <div class="stat-card">
+        <h3>Системийн төлөв</h3>
+        <strong style="font-size: 19px;">Идэвхтэй</strong>
+      </div>
+    </section>
+
+    <!-- Бүтээгдэхүүн нэмэх -->
+    <section class="section">
+      <h2>Бүтээгдэхүүн нэмэх</h2>
+
+      <form class="product-form" data-product-form>
+        <input
+          type="text"
+          name="name"
+          placeholder="Бүтээгдэхүүний нэр"
+          required
+        >
+
+        <input
+          type="number"
+          name="price"
+          placeholder="Үнэ"
+          min="0"
+          required
+        >
+
+        <input
+          type="text"
+          name="category"
+          placeholder="Ангилал"
+          required
+        >
+
+        <input
+          type="text"
+          name="image"
+          placeholder="Зургийн зам (image/photo01.jpeg)"
+        >
+
+        <textarea
+          name="description"
+          placeholder="Бүтээгдэхүүний тайлбар"
+        ></textarea>
+
+        <button type="submit">Бүтээгдэхүүн нэмэх</button>
+      </form>
+    </section>
+
+    <!-- Бүтээгдэхүүний жагсаалт -->
+    <section class="section">
+      <h2>Бүтээгдэхүүний жагсаалт</h2>
+
+      <div class="table-wrap">
+        <div data-admin-products>
+          <p>Бүтээгдэхүүний мэдээлэл энд харагдана.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Захиалга -->
+    <section class="section">
+      <h2>Захиалгын удирдлага</h2>
+
+      <div class="table-wrap">
+        <div data-admin-orders>
+          <p>Захиалгын мэдээлэл энд харагдана.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Шүүлтүүрийн календарь -->
+    <section class="section">
+      <h2>Шүүлтүүр солих календарь</h2>
+
+      <div class="legend">
+        <span class="changed">Солигдсон</span>
+        <span class="due">Хугацаа болсон</span>
+        <span class="soon">Удахгүй солих</span>
+      </div>
+
+      <div data-replacement-calendar class="calendar">
+        <p>Календарийн мэдээлэл энд харагдана.</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 Билэгт Ус • Скай Импекс ХХК
+  </footer>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

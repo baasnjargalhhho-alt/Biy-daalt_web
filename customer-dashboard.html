@@ -1,0 +1,363 @@
+
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Хэрэглэгчийн самбар | Билэгт Ус</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f5f7;
+      color: #101820;
+    }
+
+    header {
+      background: #101820;
+      color: white;
+      padding: 20px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    header h2 {
+      color: #b8d0de;
+    }
+
+    header a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 30px auto;
+    }
+
+    .welcome {
+      margin-bottom: 25px;
+    }
+
+    .welcome p {
+      color: #647887;
+      margin-top: 8px;
+    }
+
+    .profile {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      background: white;
+      padding: 22px;
+      border-radius: 14px;
+      margin-bottom: 25px;
+    }
+
+    .avatar {
+      width: 65px;
+      height: 65px;
+      border-radius: 50%;
+      background: #b8d0de;
+      display: grid;
+      place-items: center;
+      font-size: 28px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 18px;
+      margin-bottom: 25px;
+    }
+
+    .card, .section {
+      background: white;
+      padding: 22px;
+      border-radius: 14px;
+      box-shadow: 0 4px 15px #1018200d;
+    }
+
+    .card h3 {
+      font-size: 15px;
+      color: #647887;
+      margin-bottom: 12px;
+    }
+
+    .card strong {
+      font-size: 25px;
+      color: #354b60;
+    }
+
+    .section {
+      margin-bottom: 25px;
+    }
+
+    .section h2 {
+      color: #354b60;
+      margin-bottom: 18px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 500px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 13px;
+      border-bottom: 1px solid #e3ebef;
+    }
+
+    th {
+      background: #f0f5f7;
+      color: #354b60;
+    }
+
+    .calendar {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 8px;
+    }
+
+    .calendar-day {
+      background: #f0f5f7;
+      padding: 12px;
+      min-height: 70px;
+      border-radius: 8px;
+      font-size: 13px;
+    }
+
+    .changed {
+      background: #d9f2df;
+    }
+
+    .due {
+      background: #f8dada;
+    }
+
+    .soon {
+      background: #fff0c2;
+    }
+
+    .product-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    .product-list > * {
+      border: 1px solid #e3ebef;
+      padding: 15px;
+      border-radius: 10px;
+    }
+
+    button {
+      padding: 10px 15px;
+      border: none;
+      border-radius: 8px;
+      background: #354b60;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #7394ac;
+    }
+
+    .action-link {
+      display: inline-block;
+      background: #354b60;
+      color: white;
+      padding: 11px 16px;
+      border-radius: 8px;
+      text-decoration: none;
+      margin-top: 12px;
+    }
+
+    footer {
+      background: #101820;
+      color: #b8d0de;
+      padding: 22px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      header nav a {
+        display: inline-block;
+        margin: 8px 10px 0 0;
+      }
+
+      .calendar {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h2>Билэгт Ус</h2>
+
+    <nav>
+      <a href="index.html">Нүүр</a>
+      <a href="products.html">Бүтээгдэхүүн</a>
+      <a href="about.html">Бидний тухай</a>
+      <a href="order.html">Захиалга</a>
+      <a href="index.html">Гарах</a>
+    </nav>
+  </header>
+
+  <main class="container">
+
+    <div class="welcome">
+      <h1>Миний самбар</h1>
+      <p>Таны захиалга болон ус цэвэршүүлэгчийн үйлчилгээний мэдээлэл.</p>
+    </div>
+
+    <!-- Хэрэглэгчийн мэдээлэл -->
+    <section class="profile">
+      <div class="avatar">👤</div>
+
+      <div>
+        <h2>Сайн байна уу!</h2>
+        <p>Хэрэглэгчийн хувийн хэсэг</p>
+        <p>И-мэйл: example@email.com</p>
+      </div>
+    </section>
+
+    <!-- Үндсэн мэдээлэл -->
+    <section class="stats">
+      <div class="card">
+        <h3>Миний захиалга</h3>
+        <strong id="customer-order-count">0</strong>
+      </div>
+
+      <div class="card">
+        <h3>Хадгалсан бүтээгдэхүүн</h3>
+        <strong data-saved-count>0</strong>
+      </div>
+
+      <div class="card">
+        <h3>Шүүлтүүрийн бүртгэл</h3>
+        <strong id="customer-replacement-count">0</strong>
+      </div>
+
+      <div class="card">
+        <h3>Хэмнэсэн мөнгө</h3>
+        <strong id="customer-savings">0₮</strong>
+      </div>
+    </section>
+
+    <!-- Захиалгын түүх -->
+    <section class="section">
+      <h2>Миний захиалгууд</h2>
+
+      <div class="table-wrap">
+        <div data-customer-orders>
+          <p>Таны захиалгууд энд харагдана.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Хадгалсан бүтээгдэхүүн -->
+    <section class="section">
+      <h2>Хадгалсан бүтээгдэхүүн</h2>
+
+      <div data-saved-products class="product-list">
+        <p>Таны хадгалсан бүтээгдэхүүн энд харагдана.</p>
+      </div>
+
+      <a href="products.html" class="action-link">
+        Бүтээгдэхүүн үзэх
+      </a>
+    </section>
+
+    <!-- Шүүлтүүрийн мэдээлэл -->
+    <section class="section">
+      <h2>Шүүлтүүр солих хуваарь</h2>
+
+      <div class="calendar" data-replacement-calendar>
+        <p>Шүүлтүүр солих хуваарь энд харагдана.</p>
+      </div>
+
+      <p style="margin-top: 15px; color: #647887;">
+        Ногоон — солигдсон. Улаан — солих хугацаа болсон.
+        Шар — удахгүй солих шаардлагатай.
+      </p>
+    </section>
+
+    <!-- Шүүлтүүр солисон бүртгэл -->
+    <section class="section">
+      <h2>Шүүлтүүр солисон түүх</h2>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Бүтээгдэхүүн</th>
+              <th>Шүүлтүүр</th>
+              <th>Солисон огноо</th>
+              <th>Дараагийн солих огноо</th>
+            </tr>
+          </thead>
+
+          <tbody id="replacement-history">
+            <tr>
+              <td colspan="4">Одоогоор бүртгэл байхгүй байна.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Мэдэгдэл -->
+    <section class="section">
+      <h2>Мэдэгдлийн тохиргоо</h2>
+
+      <label>
+        <input type="checkbox" id="email-notification" checked>
+        И-мэйлээр сануулга авах
+      </label>
+
+      <br><br>
+
+      <label>
+        <input type="checkbox" id="sms-notification">
+        Утсаар SMS сануулга авах
+      </label>
+
+      <p style="margin-top: 12px; color: #647887;">
+        Сануулгыг бодитоор илгээхийн тулд backend болон
+        и-мэйл/SMS үйлчилгээ холбох шаардлагатай.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 Билэгт Ус • Скай Импекс ХХК
+  </footer>
+
+  <script src="js/dashboard.js"></script>
+  <script src="js/saved-likes.js"></script>
+</body>
+</html>
